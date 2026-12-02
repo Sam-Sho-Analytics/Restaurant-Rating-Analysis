@@ -117,10 +117,6 @@ By combining data preparation, exploratory analysis and Power BI visualisation, 
 | `Images/` | Dashboard screenshots |
 | `Reports/` | Detailed analytics report |
 
-## Project Links
-
-- **GitHub Repository:** [Insert repository link]
-- **Power BI Dashboard:** [Insert dashboard link]
 
 ---
 
