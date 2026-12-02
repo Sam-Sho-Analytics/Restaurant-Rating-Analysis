@@ -14,7 +14,9 @@ The objective is to analyse restaurant characteristics, understand consumer pref
 
 <!-- Replace the image path below with your actual dashboard screenshot -->
 
-![Restaurant Rating Analysis Dashboard](Images/restaurant-dashboard.png)
+![Restaurant Rating Analysis Dashboard](Mexico_Resturant_analtyics_Dashboard.png)
+
+![Resturant Customers Demographic Analytic Dashboard](Consumer_demographic_analytics_dashboard.png)
 
 *Power BI dashboard illustrating restaurant performance, consumer preferences and market insights.*
 
